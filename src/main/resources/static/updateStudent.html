@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="updateStudent.css">
+</head>
+<body><div>
+    
+    <h1>UPDATE STUDENT</h1>
+    <h3>ENTER OPTION WHICH YOU WANT TO UPDATE</h3>
+    <select name="options" id="options">
+        <option value="" disabled selected>----- Select Option -----</option>
+        <option id="optname" value="name">UPDATE NAME</option>
+        <option id="optemail" value="email">UPDATE EMAIL</option>
+        <option id="optdept" value="department">UPDATE DEPARTMENT</option>
+        <option id="optmarks" value="marks">UPDATE MARKS</option>
+    </select>
+    <form id="updateForm">
+          <label for="id">ENTER STUDENT ID:</label>
+        <input type="number" id="id" placeholder="ENTER YOUR ID" name="id" /> 
+        
+          <label for="name" class="name" >ENTER NEW STUDENT NAME :</label>
+        <input type="text" id="name" class="name" placeholder="ENTER YOUR NAME" name="name" /> 
+
+        
+        <label for="email" class="email">ENTER NEW STUDENT EMAIL:</label>
+        <input type="email" class="email" id="email" placeholder="ENTER YOUR EMAIL" name="email" />
+
+        
+        <label for="department" class="department">ENTER NEW STUDENT DEPARTMENT :</label> 
+        <input type="text" class="department" id="department" placeholder="ENTER YOUR DEPARTMENT" name="department" />
+
+        
+        <label for="marks" class="marks">ENTER NEW STUDENT MARKS :</label>
+        <input type="text" class="marks" id="marks" placeholder="ENTER YOUR MARKS" name="marks" />
+
+        <input type="submit" value="Update" id="update">
+    </form>
+</div>
+       <p id="message"></p>
+    </body>
+    <script src="updateStudent.js" ></script>
+</html>

@@ -1,0 +1,134 @@
+:root {
+    color-scheme: light;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    background: #f3f6fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 48px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(145deg, #f8fafc, #e8effa);
+}
+
+body > div {
+    width: min(100%, 560px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+h1 {
+    margin: 0 0 24px;
+    color: #172554;
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    text-align: center;
+}
+
+#studentForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 28px;
+    border: 1px solid #dbe3ef;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 32px rgb(31 41 55 / 8%);
+}
+
+#studentForm br {
+    display: none;
+}
+
+#studentForm label {
+    color: #334155;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+#studentForm input:not([type="submit"]) {
+    width: 100%;
+    min-height: 46px;
+    margin: 0 0 8px;
+    padding: 11px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #1f2937;
+    font: inherit;
+}
+
+#studentForm input::placeholder {
+    color: #94a3b8;
+}
+
+#studentForm input:focus {
+    border-color: #2563eb;
+    outline: 3px solid rgb(37 99 235 / 16%);
+}
+
+#studentForm input[type="submit"] {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 6px;
+    padding: 12px 16px;
+    border: 1px solid #1d4ed8;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+#studentForm input[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+#studentForm input[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+#studentForm input[type="submit"]:focus-visible {
+    outline: 3px solid rgb(37 99 235 / 30%);
+    outline-offset: 2px;
+}
+
+#message {
+    margin: 18px 0 0;
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 32px 16px;
+    }
+
+    #studentForm {
+        padding: 22px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #studentForm input[type="submit"] {
+        transition: none;
+    }
+}
